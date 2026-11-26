@@ -20,7 +20,7 @@ I am now a research scientist at [XIO Sustainability Analytics](https://www.xio-
 
 ## &#128218; Inspiration
 There is so much fascinating, surprising, and at times even funny research out there and I would like to share here some of it. A few of my all-time favourite academic publications include:
-- the [biodiversity threat hotspots paper](https://folk.ntnu.no/daniemor/pdf/MoranKanemoto2017_SpatialFootprintBiodiv.pdf) by my former master thesis supervisor Dan Moran and Keiichiro Kanemoto,
+- the [2017-paper](https://www.nature.com/articles/s41559-016-0023) by my former master thesis supervisor Dan Moran and Keiichiro Kanemoto on biodiversity threat hotspots,
 - the [2020-paper](https://doi.org/10.1038/s41586-020-2189-9) by Christopher Trisos and colleagues on the projected timing of abrupt ecological disruption from climate change,
 - Fritz Machlup's [1958-account](https://link.springer.com/article/10.1007/BF01317020) of weaselwords and jargon in economics concerning the analysis of structure and structural change.
 - Nelson Goodman's philosophical [1975-treatise](https://link.springer.com/article/10.1007/BF00223133) "Words, works, and worlds" on world-making.
@@ -52,8 +52,7 @@ Before that, while still a master's student at NTNU, I contributed as a teaching
 
 ## &#128221; Publications
 - Wood Hansen, O. & **Koslowski, M.** (2026): *Sector-specific climate policies for a green industrial transition with public support.* [Climate Policy, 1-18](https://doi.org/10.1080/14693062.2026.2651852).
-- **Koslowski M.**, Hertwich E., Wood R. (2025): *From single to joint production under rectangular technology choice.* [Economic Systems Research,
-37(2), 276–305](https://doi.org/10.1080/09535314.2024.2445717).
+- **Koslowski M.**, Hertwich E., Wood R. (2025): *From single to joint production under rectangular technology choice.* [Economic Systems Research, 37(2), 276–305](https://doi.org/10.1080/09535314.2024.2445717).
 - Hertwich, E. G., **Koslowski, M.**, & Rasul, K. (2024): *Linking hypothetical extraction, the accumulation of production factors, and the addition of value.* [Journal of Industrial Ecology, 28, 736–750](https://doi.org/10.1111/jiec.13522).
 - Davin K., **Koslowski M.**, Dorber M., Hertwich E. (2024): *Examining global biodiversity accounts: Implications of aggregating characterization factors from elementary flows in multi-regional input–output analysis.* [Journal of Industrial Ecology, 28, 1422–1434](https://doi.org/10.1111/jiec.13556).
 - Verones F., Gjedde P., **Koslowski M.**, Woods J.S., Lonka R., Stadler K. (2023): *MarINvaders: a web toolkit of marine invasive species for use in environmental decision-making.* [Ecosphere 14 (11): e4697](https://doi.org/10.1002/ecs2.4697).

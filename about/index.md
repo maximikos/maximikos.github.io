@@ -30,7 +30,7 @@ Prior to my PhD, I worked as Data & Verification Lead at [ClimatePoint](https://
 
 ## Education
 
-I hold an M.Sc. in Industrial Ecology (2018), from the very same programme where I did my PhD, and a B.Sc. in Industrial Engineering and Management (2015) from the Ilmenau University of Technology. During and between my studies I had the chance through multiple long-term internships and summer jobs to gain experiences in research, the automotive sector, and the aviation industry.
+I hold a PhD (2026) and an MSc (2018) in Industrial Ecology from NTNU and a BSc in Industrial Engineering and Management (2015) from the Ilmenau University of Technology. During and between my studies I had the chance through multiple long-term internships and summer jobs to gain experiences in research, the automotive sector, and the aviation industry.
 
 ## Miscellaneous
 
